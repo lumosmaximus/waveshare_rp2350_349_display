@@ -1,0 +1,41 @@
+# ---- Zephyr / west build output ----
+build/
+build-*/
+twister-out/
+twister-out.*/
+
+# Build artifacts (kept out even if a build dir is nested oddly).
+# Use `git add -f` if you ever want to publish a release image.
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.uf2
+*.map
+*.lst
+*.d
+
+# ---- CMake ----
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# ---- west workspace state (never belongs in a project repo) ----
+.west/
+.venv/
+venv/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+
+# ---- editors / OS ----
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+.DS_Store
+Thumbs.db

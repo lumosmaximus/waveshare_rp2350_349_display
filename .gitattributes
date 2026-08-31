@@ -1,0 +1,10 @@
+# Normalise line endings: LF in the repo, native in the working tree.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.uf2 binary
+*.bin binary
+*.hex binary
+*.elf binary

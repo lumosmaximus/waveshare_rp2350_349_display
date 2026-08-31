@@ -1,0 +1,16 @@
+# Copyright (c) 2026 Adi Nandanamudi
+# SPDX-License-Identifier: Apache-2.0
+
+CONFIG_BUILD_OUTPUT_HEX=y
+CONFIG_BUILD_OUTPUT_UF2=y
+CONFIG_CLOCK_CONTROL=y
+CONFIG_GPIO=y
+CONFIG_RESET=y
+CONFIG_SERIAL=y
+CONFIG_USE_DT_CODE_PARTITION=y
+
+# NOTE: the console itself is NOT configured here. This board's console is the
+# USB CDC-ACM device, supplied by the upstream `cdc-acm-console` snippet:
+#     west build -S cdc-acm-console ...
+# The snippet adds CONFIG_USB_DEVICE_STACK_NEXT/CONSOLE/UART_CONSOLE and points
+# chosen zephyr,console at a cdc-acm-uart node it creates under &zephyr_udc0.

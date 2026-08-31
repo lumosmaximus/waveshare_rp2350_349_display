@@ -1,0 +1,6 @@
+board:
+  name: rp2350_touch_lcd_3_49
+  full_name: RP2350-Touch-LCD-3.49
+  vendor: waveshare
+  socs:
+  - name: rp2350b

@@ -1,0 +1,13 @@
+identifier: rp2350_touch_lcd_3_49/rp2350b/m33
+name: Waveshare RP2350-Touch-LCD-3.49 (Cortex-M33)
+type: mcu
+arch: arm
+flash: 16384
+ram: 520
+vendor: waveshare
+toolchain:
+  - zephyr
+  - gnuarmemb
+supported:
+  - gpio
+  - uart
